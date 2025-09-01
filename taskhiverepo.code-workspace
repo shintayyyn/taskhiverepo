@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../TaskHive/taskhive-client"
+		},
+		{
+			"path": "../TaskHive/taskhive-server"
+		}
+	],
+	"settings": {}
+}
